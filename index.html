@@ -2,107 +2,218 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MAKKHON | Premium Collection</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAKKHON | Luxury Fashion</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #F5F0E7;
-            color: #171717;
-        }
+body {
+    font-family: Georgia, serif;
+    background: #111111;
+    color: #f5f0e7;
+}
 
-        header {
-            background: #171717;
-            color: #C6A15B;
-            text-align: center;
-            padding: 30px 15px;
-        }
+header {
+    background: #080808;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #c6a15b;
+}
 
-        header h1 {
-            font-size: 38px;
-            letter-spacing: 5px;
-        }
+.logo {
+    color: #c6a15b;
+    font-size: 30px;
+    letter-spacing: 6px;
+    font-weight: bold;
+}
 
-        header p {
-            margin-top: 10px;
-            color: #F5F0E7;
-            letter-spacing: 3px;
-        }
+nav a {
+    color: #f5f0e7;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
 
-        nav {
-            text-align: center;
-            padding: 18px;
-        }
+nav a:hover {
+    color: #c6a15b;
+}
 
-        nav a {
-            color: #171717;
-            text-decoration: none;
-            margin: 10px;
-        }
+.hero {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #080808, #292015, #080808);
+}
 
-        .hero {
-            text-align: center;
-            padding: 90px 20px;
-        }
+.hero p {
+    color: #c6a15b;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
 
-        .hero h2 {
-            font-size: 36px;
-            margin-bottom: 15px;
-        }
+.hero h1 {
+    font-size: clamp(38px, 7vw, 68px);
+    margin-bottom: 20px;
+}
 
-        .hero p {
-            margin-bottom: 25px;
-        }
+.hero .description {
+    color: #ddd0b7;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
 
-        .btn {
-            background: #C6A15B;
-            color: #171717;
-            padding: 13px 28px;
-            text-decoration: none;
-            display: inline-block;
-        }
+.btn {
+    background: #c6a15b;
+    color: #111;
+    padding: 14px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
 
-        footer {
-            background: #171717;
-            color: #F5F0E7;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+.btn:hover {
+    background: #f0d49a;
+}
+
+.collection {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.section-title {
+    color: #c6a15b;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: #1b1b1b;
+    border: 1px solid #514027;
+    padding-bottom: 25px;
+}
+
+.product-image {
+    height: 260px;
+    background: linear-gradient(145deg, #392b1d, #17120d, #75603c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e4c17d;
+    font-size: 18px;
+    letter-spacing: 3px;
+}
+
+.product h3 {
+    color: #e5c17a;
+    margin: 20px 0 10px;
+}
+
+.product p {
+    color: #ddd;
+    margin-bottom: 18px;
+}
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 30px 15px;
+    border-top: 1px solid #c6a15b;
+    color: #c6a15b;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>MAKKHON</h1>
-        <p>PREMIUM COLLECTION</p>
-    </header>
-
+<header>
+    <div class="logo">MAKKHON</div>
     <nav>
-        <a href="#">Home</a>
-        <a href="#">Saree</a>
-        <a href="#">Collection</a>
-        <a href="#">Contact</a>
+        <a href="#">HOME</a>
+        <a href="#collection">COLLECTION</a>
+        <a href="#contact">CONTACT</a>
     </nav>
+</header>
 
-    <section class="hero">
-        <h2>Elegance in Every Thread</h2>
-        <p>Discover the beauty of premium fashion with Makkhon.</p>
-        <a href="#" class="btn">Explore Collection</a>
-    </section>
+<section class="hero">
+    <p>WELCOME TO MAKKHON</p>
+    <h1>Elegance in Every Thread</h1>
+    <div class="description">
+        Discover the beauty of timeless fashion.
+    </div>
+    <a href="#collection" class="btn">EXPLORE COLLECTION</a>
+</section>
 
-    <footer>
-        <p>© 2026 MAKKHON. All Rights Reserved.</p>
-    </footer>
+<section class="collection" id="collection">
+    <h2 class="section-title">Our Collection</h2>
+    <p class="subtitle">Discover Your Signature Style</p>
+
+    <div class="products">
+
+        <div class="product">
+            <div class="product-image">SAREE 01</div>
+            <h3>Premium Saree</h3>
+            <p>Price: ৳ 990</p>
+            <a class="btn" href="#contact">ORDER NOW</a>
+        </div>
+
+        <div class="product">
+            <div class="product-image">SAREE 02</div>
+            <h3>Elegant Saree</h3>
+            <p>Price: ৳ 1,250</p>
+            <a class="btn" href="#contact">ORDER NOW</a>
+        </div>
+
+        <div class="product">
+            <div class="product-image">SAREE 03</div>
+            <h3>Classic Saree</h3>
+            <p>Price: ৳ 1,490</p>
+            <a class="btn" href="#contact">ORDER NOW</a>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+    <h2>MAKKHON</h2>
+    <p>Premium Clothing & Saree Collection</p>
+    <p>Contact us through our Facebook Page.</p>
+    <p>© 2026 MAKKHON. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
-<!-- Makkhon website update -->
